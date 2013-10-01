@@ -22,7 +22,7 @@ int main()
     }
     lcd.cls();
     lcd.printf("Trying to update time...\r\n");
-    if (ntp.setTime("ca.pool.ntp.org") == 0) {
+    if (ntp.setTime("0.pool.ntp.org") == 0) {
         lcd.printf("Set time successfully\r\n");
         while(1) {
             lcd.cls();
